@@ -2,7 +2,7 @@
 
 ARIN 121 Final Project.
 
-**Driver Fit Assistant** is an AI application that helps beginner to mid-handicap golfers choose a driver without paying for a professional fitting. It asks about the golfer's height, swing speed, ball flight, usual miss and budget one question at a time, then recommends a starting driver setup (loft, head type, shaft flex and weight, length, grip) with a reason for each, a shortlist of real driver models within budget, and a checklist for testing in a shop.
+**Driver Fit Assistant** is an AI application that helps golfers of all handicaps choose a driver without paying for a professional fitting. It asks about the golfer's handedness, skill level, swing speed, ball flight, usual miss and budget one question at a time, with optional launch-monitor numbers. It then recommends a starting driver setup (loft and hosel setting, head type, and a shaft from our shaft list with its flex and weight) with a reason for each, a shortlist of real driver models within budget, and a checklist for testing in a shop.
 
 ## Files
 
