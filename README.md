@@ -14,5 +14,5 @@ ARIN 121 Final Project.
 
 ## Links
 
-- Published application: *(add after publishing)*
-- Application code repository: *(add after pushing from Build)*
+- Published application: https://driver-fit-assistant.ai.studio
+- Application code repository: https://github.com/Luke-345/driver-fit-assistant-app
